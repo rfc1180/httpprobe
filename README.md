@@ -38,6 +38,11 @@ httpprobe -n 20 -c 4 --max-p95 300 https://api.x.ai/v1/models
 httpprobe -n 10 --json https://example.com
 ```
 
+## Related
+
+- [certwatch](https://github.com/rfc1180/certwatch) — bulk TLS/SSL certificate & expiry monitor
+- [hookbox](https://github.com/rfc1180/hookbox) — local webhook catcher, inspector & replayer
+
 ## License
 
 MIT
