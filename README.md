@@ -25,6 +25,10 @@ SLA Gate: PASS (p95 94ms <= 300ms)
 Download a prebuilt binary for macOS or Linux from [GitHub Releases](https://github.com/rfc1180/httpprobe/releases/latest), or install with Go:
 
 ```bash
+# Homebrew (macOS / Linux)
+brew install rfc1180/tap/httpprobe
+
+# Or Go
 go install github.com/rfc1180/httpprobe@latest
 ```
 
